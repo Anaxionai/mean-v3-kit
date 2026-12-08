@@ -1,0 +1,33 @@
+/* Plain, readable styles for every page until Tailwind.
+   TODO(task 15): replace everything in this file with @import "tailwindcss";
+   and rebuild these styles as Tailwind classes in the templates. */
+
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #ffffff;
+}
+
+body {
+  margin: 0 auto;
+  padding: 0 16px 32px;
+  max-width: 960px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 6px 10px;
+}
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
