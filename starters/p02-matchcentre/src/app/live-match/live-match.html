@@ -1,0 +1,14 @@
+<!--
+  TODO(task 12): @if (match(); as m) { ... } @else { <p>Loading…</p> }.
+  Inside, the score line, then <div class="board"> with
+  <app-scorecard class="scorecard" [match]="m" /> and
+  <app-commentary class="commentary" [match]="m" />.
+  TODO(task 13): a third <section> on the board with <h2>Run rate</h2> and
+  <app-run-rate-chart [points]="points()" />.
+  TODO(task 14): three states. Loading: <p role="status">Loading the match…</p>
+  while there is no match and no error. Error: <p role="alert"> with
+  "Live updates stopped. Retrying every 2 seconds." and the time of the last
+  good update, above the last good match. Empty: when the latest innings has
+  no balls yet, "The match has not started yet." in place of the tables and
+  the chart.
+-->

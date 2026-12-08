@@ -1,0 +1,5 @@
+/* The seat grid.
+   TODO(task 12): a CSS grid of seat buttons, 4 per row on a phone and 8 from
+   640 pixels (a min-width media query), each button at least 44 pixels high
+   and wide. Booked seats grey.
+   TODO(task 15): empty this file when Tailwind classes take over. */

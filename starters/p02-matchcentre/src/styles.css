@@ -1,0 +1,11 @@
+/* The app's global stylesheet: every component uses these styles.
+
+   TODO(task 11): replace this comment with your styles from mockup.css.
+     <app-scorecard> and <app-commentary> become the grid's children, so give
+     them the classes that carry your grid areas.
+   TODO(task 12): move the grid rules from main to .board, the <div> that
+     LiveMatch puts around the scorecard and the commentary.
+   TODO(task 13): svg { width: 100%; height: auto; }, so the chart fits a
+     360-pixel phone.
+   TODO(task 14): a visible focus ring on every button, and any contrast fixes
+     that Lighthouse asks for. */
